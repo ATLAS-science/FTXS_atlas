@@ -1,0 +1,10 @@
+# FTXS 2021 (11th FTXS), held with SC 2021
+# source: https://sc21.supercomputing.org (programme pages); dblp (conf/ftxs) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+@keynote Fault Tolerance and Resilience in Neuromorphic Systems | Catherine Schuman
+Statistical Framework for Two-Party Acceptance Testing of HPC Systems for Reliability | Nathan DeBardeleben {Nathan DeBardeleben Dblpigxidd}; Tom Burr {Tom Burr Dblpbdxceci}; Stephen Penton {Stephen Penton Dblpdajxjfia}; Craig S. Walker {Craig S. Walker Dblpeaexfdha}; Josip Loncaric {Josip Loncaric Dblpbixfab}; William M. Jones {William M. Jones Dblpafxdafj}
+Assessing the Use Cases of Persistent Memory in High-Performance Scientific Computing | Yehonatan Fridman {Yehonatan Fridman Dblpcgcxdjfi}; Yaniv Snir {Yaniv Snir Dblpdabxibge}; Matan Rusanovsky {Matan Rusanovsky Dblpceexehja}; Kfir Zvi {Kfir Zvi Dblpccexjcdc}; Harel Levin {Harel Levin Dblpcabxebeb}; Danny Hendler {Danny Hendler Dblphbxbeid}; Hagit Attiya {Hagit Attiya Dblpaxhagitattiya}; Gal Oren {Gal Oren Dblpbidxahdf}
+Incorporating Fault-Tolerance Awareness into System-Level Modeling and Simulation | Trokon Johnson {Trokon Johnson Dblpdadxiace}; Herman Lam {Herman Lam Dblplxhermanlam}
+Relaxed Replication for Energy Efficient and Resilient GPU Computing | Zheng Miao {Zheng Miao Dblpbhbxdjgb}; Jon C. Calhoun {Jon Calhoun Dblpcfcxhbfg}; Rong Ge {Rong Ge Dblpijxgigjyc}
+Doubt and Redundancy Kill Soft Errors - Towards Detection and Correction of Silent Data Corruption in Task-based Numerical Software | Philipp Samfass {Philipp Samfass Dblpbiixbdac}; Tobias Weinzierl {Tobias Weinzierl Dblpgixgehd}; Anne Reinarz {Anne Reinarz Dblpbdexidbh}; Michael Bader {Michael Bader Dblpbexbddd}

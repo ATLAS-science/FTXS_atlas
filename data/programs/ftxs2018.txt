@@ -1,0 +1,13 @@
+# FTXS 2018 (8th FTXS), held with SC 2018
+# source: dblp (conf/sc) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+SaNSA - The Supercomputer and Node State Architecture | Neil Agarwal {Neil Agarwal Dblpcdcxajae}; Hugh Greenberg {Hugh Greenberg Dblpbgfxddhc}; Sean Blanchard {Sean Blanchard Dblpjdxbbbee}; Nathan DeBardeleben {Nathan DeBardeleben Dblpigxidd}
+Analyzing the Impact of System Reliability Events on Applications in the Titan Supercomputer | Rizwan A. Ashraf {Rizwan A. Ashraf Dblpcafxhbbg}; Christian Engelmann {Christian Engelmann Dblphbxefbe}
+A Comprehensive Informative Metric for Analyzing HPC System Status Using the LogSCAN Platform | Yawei Hui {Yawei Hui Dblpcahxhgae}; Byung-Hoon Park {Byung-Hoon Park Dblpihxehee}; Christian Engelmann {Christian Engelmann Dblphbxefbe}
+Fault Tolerant Cholesky Factorization on GPUs | Felix Loh {Felix Loh Dblpbgexfcgh}; Kewal K. Saluja {Kewal K. Saluja Dblphexfbed}; Parameswaran Ramanathan {Parameswaran Ramanathan Dblprxpramanathan}
+Towards Ad Hoc Recovery for Soft Errors | Nuria Losada {Nuria Losada Dblpbfdxhjid}; Leonardo Bautista-Gomez {Leonardo Bautista-Gomez Dblpeixbaeeb}; Kai Keller {Kai Keller Dblpcdcxajgb}; Osman S. Unsal {Osman S. Unsal Dblphjxbiaj}
+Extending and Evaluating Fault-Tolerant Preconditioned Conjugate Gradient Methods | Carlos Pachajoa {Carlos Pachajoa Dblpbcfxccfh}; Markus Levonyak {Markus Levonyak Dblpcdcxajeh}; Wilfried N. Gansterer {Wilfried N. Gansterer Dblphdxdadh}
+CPU Overheating Characterization in HPC Systems: A Case Study | Marc Platini {Marc Platini Dblpcdcxbbbc}; Thomas Ropars {Thomas Ropars Dblpfexgcjc}; Benoit Pelletier {Benoit Pelletier Dblpbexedba}; Noel De Palma {Noel De Palma Dblpfixdhjd}
+Improving Application Resilience by Extending Error Correction with Contextual Information | Alexandra Poulos {Alexandra Poulos Dblpcdcxbbbf}; Dylan Wallace {Dylan Wallace Dblpcaexghce}; Robert Robey {Robert Robey Dblpbjxjgdi}; Laura Monroe {Laura Monroe Dblpbexiic}; Vanessa Job {Vanessa Job Dblpcdcxbbcg}; Sean Blanchard {Sean Blanchard Dblpjdxbbbee}; William M. Jones {William M. Jones Dblpafxdafj}; Nathan DeBardeleben {Nathan DeBardeleben Dblpigxidd}
+Influence of A-Posteriori Subcell Limiting on Fault Frequency in Higher-Order DG Schemes | Anne Reinarz {Anne Reinarz Dblpbdexidbh}; Jean-Mathieu Gallard {Jean-Mathieu Gallard Dblpccixjdfd}; Michael Bader {Michael Bader Dblpbexbddd}

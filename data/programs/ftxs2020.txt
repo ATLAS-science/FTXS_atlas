@@ -1,0 +1,10 @@
+# FTXS 2020 (10th FTXS), held with SC 2020
+# source: dblp (conf/sc) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+Checkpointing OpenSHMEM Programs Using Compiler Analysis | Md Abdullah Shahneous Bari {Md Abdullah Shahneous Bari Dblpbjbxdahd}; Debasmita Basu {Debasmita Basu Dblpcidxcjbj}; Wenbin Lu {Wenbin Lu Dblpbixiffg}; Tony Curtis {Tony Curtis Dblpbdaxccgh}; Barbara M. Chapman {Barbara M. Chapman Dblpcxbarbaramchapman}
+Towards Distributed Software Resilience in Asynchronous Many- Task Programming Models | Nikunj Gupta {Nikunj Gupta Dblpjexgbgc}; Jackson R. Mayo {Jackson R. Mayo Dblpjbxbaf}; Adrian S. Lemoine {Adrian S. Lemoine Dblpceixiacg}; Hartmut Kaiser {Hartmut Kaiser Dblpgdxgdhj}
+Improving Scalability of Silent-Error Resilience for Message-Passing Solvers via Local Recovery and Asynchrony | Hemanth Kolla {Hemanth Kolla Dblpgfxbadgh}; Jackson R. Mayo {Jackson R. Mayo Dblpjbxbaf}; Keita Teranishi {Keita Teranishi Dblpfjxjbd}; Robert C. Armstrong {Robert C. Armstrong Dblpcgxjhb}
+Models for Resilience Design Patterns | Mohit Kumar {Mohit Kumar Dblpbexbdec}; Christian Engelmann {Christian Engelmann Dblphbxefbe}
+From tasks graphs to asynchronous distributed checkpointing with local restart | Romain Lion {Romain Lion Dblpchhxfbfb}; Samuel Thibault {Samuel Thibault Dblpfcxbdgc}
+A Generic Strategy for Node-Failure Resilience for Certain Iterative Linear Algebra Methods | Carlos Pachajoa {Carlos Pachajoa Dblpbcfxccfh}; Robert Ernstbrunner {Robert Ernstbrunner Dblpcidxcafi}; Wilfried N. Gansterer {Wilfried N. Gansterer Dblphdxdadh}

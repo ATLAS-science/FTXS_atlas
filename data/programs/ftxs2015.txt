@@ -1,0 +1,14 @@
+# FTXS 2015 (5th FTXS), held with HPDC 2015
+# source: dblp (conf/hpdc) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+@keynote Failures in Large-Scale Systems: Insights from the Field | Sudhanva Gurumurthi {Sudhanva Gurumurthi Dblpghxbafb}
+Resilient Matrix Multiplication of Hierarchical Semi-Separable Matrices | Brian Austin {Brian Austin Dblpdixeafa}; Eric Roman {Eric Roman Dblpdcxdai}; Xiaoye Sherry Li {Xiaoye Sherry Li Dblpcfxbahe}
+Voltage Overscaling Algorithms for Energy-Efficient Workflow Computations With Timing Errors | Aurélien Cavelan {Aurélien Cavelan Dblpbgbxefai}; Yves Robert {Yves Robert Dblprxyvesrobert}; Hongyang Sun {Hongyang Sun Dblpaaxcbbi}; Frédéric Vivien {Frédéric Vivien Dblpbexdihc}
+How Much SSD Is Useful for Resilience in Supercomputers | Aiman Fang {Aiman Fang Dblpbgexfdhb}; Andrew A. Chien {Andrew A. Chien Dblpcxaachien}
+A Principled Approach to HPC Event Monitoring | Alireza Goudarzi {Alireza Goudarzi Dblpeexjfai}; Dorian C. Arnold {Dorian C. Arnold Dblpchxeefa}; Darko Stefanovic {Darko Stefanovic Dblpsxdarkostefanovic}; Kurt B. Ferreira {Kurt B. Ferreira Dblpjcxdgae}; Guy Feldman {Guy Feldman Dblpbgexfdgc}
+Empirical Studies of the Soft Error Susceptibility ofSorting Algorithms to Statistical Fault Injection | Qiang Guan {Qiang Guan Dblpcaxbcff}; Nathan DeBardeleben {Nathan DeBardeleben Dblpigxidd}; Sean Blanchard {Sean Blanchard Dblpjdxbbbee}; Song Fu {Song Fu Dblpfhxcddf}
+Transient Fault Resilient QR Factorization on GPUs | Felix Loh {Felix Loh Dblpbgexfcgh}; Parameswaran Ramanathan {Parameswaran Ramanathan Dblprxpramanathan}; Kewal K. Saluja {Kewal K. Saluja Dblphexfbed}
+LogDiver: A Tool for Measuring Resilience of Extreme-Scale Systems and Applications | Catello Di Martino {Catello Di Martino Dblpmxcatellodimartino}; Saurabh Jha {Saurabh Jha Dblpbdaxccji}; William Kramer {William Kramer Dblpcixfcae}; Zbigniew T. Kalbarczyk {Zbigniew T. Kalbarczyk Dblpbixfjif}; Ravishankar K. Iyer {Ravishankar K. Iyer Dblpixravishankarkiyer}
+The Path to Exascale: Code Optimizations and Hardening Solutions Reliability | Daniel Alfonso Gonçalves de Oliveira {Daniel Alfonso Gonçalves de Oliveira Dblpbcbxbjdc}; Laércio Lima Pilla {Laércio Lima Pilla Dblphfxcfic}; Caio B. Lunardi {Caio B. Lunardi Dblpbfbxebbc}; Luigi Carro {Luigi Carro Dblpcfxfcbe}; Philippe O. A. Navaux {Philippe O. A. Navaux Dblphexbcgc}; Paolo Rech {Paolo Rech Dblpgexfdea}
+Evolving the Message Passing Programming Model via a Fault-Tolerant, Object-oriented Transport Layer | Jeremiah J. Wilke {Jeremiah J. Wilke Dblpbdcxgjec}; Keita Teranishi {Keita Teranishi Dblpfjxjbd}; Janine C. Bennett {Janine C. Bennett Dblphfxhah}; Hemanth Kolla {Hemanth Kolla Dblpgfxbadgh}; David S. Hollman {David S. Hollman Dblpbgexfdfe}; Nicole Slattengren {Nicole Slattengren Dblpbfbxebbe}

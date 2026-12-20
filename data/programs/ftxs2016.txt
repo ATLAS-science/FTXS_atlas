@@ -1,0 +1,11 @@
+# FTXS 2016 (6th FTXS), held with HPDC 2016
+# source: dblp (conf/hpdc) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+@invited The K computer and its failures | Fumiyoshi Shoji {Fumiyoshi Shoji Dblpbgxjjci}
+An Examination of the Impact of Failure Distribution on Coordinated Checkpoint/Restart | Scott Levy {Scott Levy Dblpbdcxbhbd}; Kurt B. Ferreira {Kurt B. Ferreira Dblpjcxdgae}
+Fault Tolerance in the Parareal Method | Allan S. Nielsen {Allan S. Nielsen Dblpbidxcfgd}; Jan S. Hesthaven {Jan S. Hesthaven Dblpeexdjj}
+Adding Fault Tolerance to NPB Benchmarks Using ULFM | Zachary W. Parchman {Zachary W. Parchman Dblpbidxcgda}; Geoffroy Vallée {Geoffroy Vallée Dblpacxgbie}; Thomas J. Naughton {Thomas J. Naughton Dblpaexbdee}; Christian Engelmann {Christian Engelmann Dblphbxefbe}; David E. Bernholdt {David E. Bernholdt Dblpahxfbhd}; Stephen L. Scott {Stephen L. Scott Dblpifxfffc}
+ULFM-MPI Implementation of a Resilient Task-Based Partial Differential Equations Preconditioner | Francesco Rizzi {Francesco Rizzi Dblpabxjehf}; Karla Morris {Karla Morris Dblpaaxdcha}; Khachik Sargsyan {Khachik Sargsyan Dblpifxhhij}; Paul Mycek {Paul Mycek Dblpbhaxcbij}; Cosmin Safta {Cosmin Safta Dblpiixhhij}; Bert J. Debusschere {Bert J. Debusschere Dblpigxfbi}; Olivier P. Le Maître {Olivier P. Le Maître Dblpcixhibd}; Omar M. Knio {Omar M. Knio Dblpafxfiij}
+In-Situ Mitigation of Silent Data Corruption in PDE Solvers | Maher Salloum {Maher Salloum Dblpgixjbch}; Jackson R. Mayo {Jackson R. Mayo Dblpjbxbaf}; Robert C. Armstrong {Robert C. Armstrong Dblpcgxjhb}
+A Self-Correcting Connected Components Algorithm | Piyush Sao {Piyush Sao Dblpbecxijhj}; Oded Green {Oded Green Dblpbbgxaiac}; Chirag Jain {Chirag Jain Dblpcfxfhcd}; Richard W. Vuduc {Richard W. Vuduc Dblpvxrvuduc}
