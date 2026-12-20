@@ -1,0 +1,9 @@
+# FTXS 2024 (14th FTXS), held with SC 2024
+# source: https://sc24.supercomputing.org (programme pages) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+@invited Error-Resilient Machine Learning for HPC: Challenges and Opportunities | Karthik Pattabiraman {Karthik Pattabiraman Dblpjbxfdee}
+Achieving High-Performance Fault-Tolerant Routing in HyperX Interconnection Networks | Cristóbal Camarero {Cristóbal Camarero Dblpfaxicd}; Alejandro Cano {Alejandro Cano Dblpdfaxbaci}; Carmen Martínez; Ramón Beivide {Ramón Beivide Dblpcexfcha}
+From Failure to Insight: Analyzing Disk Breakdowns in Large-Scale HPC Environments | Anjus George {Anjus George Dblpccdxaidc}; Meng Wang; Jesse Hanley {Jesse Hanley Dblpbeixbcbd}; Garrett Wilson Ransom {Garrett Wilson Ransom Dblpdfjxgbjc}; John Bent {John Bent Dblphhxehdd}; Christopher Zimmer
+Octopus: Experiences with a Hybrid Event-Driven Architecture for Distributed Scientific Computing | Haochen Pan {Haochen Pan Dblpcffxhfej}; Ryan Chard {Ryan Chard Dblpbcexcbcc}; Sicheng Zhou; Alok Kamatar {Alok Kamatar Dblpddcxgdfa}; Rafael Vescovi {Rafael Vescovi Dblpccaxgieg}; Valerie Hayot-Sasson {Valerie Hayot-Sasson Dblpcbaxcdhg}; André Bauer; Maxime Gonthier {Maxime Gonthier Dblpdccxajjc}; Kyle Chard {Kyle Chard Dblpbaxgggb}; Ian Foster {Ian Foster Dblpfxiantfoster}
+Checkpointing Strategies for a Fixed-Length Execution | Anne Benoit {Anne Benoit Dblpdixeefc}; Lucas Perotin {Lucas Perotin Dblpchixacjg}; Yves Robert {Yves Robert Dblprxyvesrobert}; Frédéric Vivien {Frédéric Vivien Dblpbexdihc}

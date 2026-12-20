@@ -1,0 +1,13 @@
+# FTXS 2013 (3rd FTXS), held with HPDC 2013
+# source: dblp (conf/hpdc) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+@keynote Toward resilient algorithms and applications | Michael A. Heroux {Michael A. Heroux Dblpcbxbace}
+@invited Circuits for resilient systems | Vivek De {Vivek De Dblpjhxddde}
+Fault tolerance using lower fidelity data in adaptive mesh applications | Anshu Dubey {Anshu Dubey Dblphjxgdee}; Prateeti Mohapatra {Prateeti Mohapatra Dblpcfxbfhe}; Klaus Weide {Klaus Weide Dblpejxehbb}
+Replication for send-deterministic MPI HPC applications | Arnaud Lefray {Arnaud Lefray Dblpbdaxcchh}; Thomas Ropars {Thomas Ropars Dblpfexgcjc}; André Schiper {André Schiper Dblpsxandreschiper}
+Using unreliable virtual hardware to inject errors in extreme-scale systems | Scott Levy {Scott Levy Dblpbdcxbhbd}; Matthew G. F. Dosanjh {Matthew G. F. Dosanjh Dblpbcbxbiii}; Patrick G. Bridges {Patrick G. Bridges Dblpjhxdghh}; Kurt B. Ferreira {Kurt B. Ferreira Dblpjcxdgae}
+When is multi-version checkpointing needed? | Guoming Lu {Guoming Lu Dblpbdcxbhcd}; Ziming Zheng {Ziming Zheng Dblpddxcbcd}; Andrew A. Chien {Andrew A. Chien Dblpcxaachien}
+Fault detection in multi-core processors using chaotic maps | Nageswara S. V. Rao {Nageswara S. V. Rao Dblpbdxdaae}
+Neutron sensitivity and software hardening strategies for matrix multiplication and FFT on graphics processing units | Paolo Rech {Paolo Rech Dblpgexfdea}; Laércio Lima Pilla {Laércio Lima Pilla Dblphfxcfic}; Francesco Silvestri {Francesco Silvestri Dblpacxgefgyb}; Philippe Olivier Alexandre Navaux {Philippe O. A. Navaux Dblphexbcgc}; Luigi Carro {Luigi Carro Dblpcfxfcbe}
+Energy-aware I/O optimization for checkpoint and restart on a NAND flash memory system | Takafumi Saito {Takafumi Saito Dblpgcxbjba}; Kento Sato {Kento Sato Dblphbxdagj}; Hitoshi Sato {Hitoshi Sato Dblpjdxbjcd}; Satoshi Matsuoka {Satoshi Matsuoka Dblpfhxeege}

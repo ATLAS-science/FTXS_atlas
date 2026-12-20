@@ -1,0 +1,11 @@
+# FTXS 2023 (13th FTXS), held with SC 2023
+# source: https://sc23.supercomputing.org (programme pages) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+Optimizing Write Performance for Checkpointing to Parallel File Systems Using LSM-Trees | Serdar Bulut {Serdar Bulut Dblpchaxajig}; Steven A. Wright
+Recovery from Silent Data Corruption via Spatial Data Prediction | Kristen Guernsey {Kristen Guernsey Dblpdgaxcidf}; Sarah Placke {Sarah Placke Dblpdbdxcgbi}; Alexandra Poulos {Alexandra Poulos Dblpcdcxbbbf}; Jon Calhoun {Jon Calhoun Dblpcfcxhbfg}
+Disk Failure Trends in Alpine Storage System | Anjus George {Anjus George Dblpccdxaidc}; Jesse Hanley {Jesse Hanley Dblpbeixbcbd}; Sarp Oral {Sarp Oral Dblpgbxfbhi}
+Using Benford's Law to Identify Unusual Failure Regions | Kurt Ferreira {Kurt B. Ferreira Dblpjcxdgae}; Scott Levy {Scott Levy Dblpbdcxbhbd}
+Dynamic Selective Protection of Sparse Iterative Solvers via ML Prediction of Soft Error Impacts | Zizhao Chen {Zizhao Chen Dblpdcbxabej}; Thomas Verrecchia {Thomas Verrecchia Dblpdgaxchbf}; Hongyang Sun {Hongyang Sun Dblpaaxcbbi}; Joshua Booth; Padma Raghavan {Padma Raghavan Dblpjgxgbde}
+Evaluating the Resiliency of Posits for Scientific Computing | Benjamin Schlueter {Benjamin Schlueter Dblpdgaxcgdb}; Jon Calhoun {Jon Calhoun Dblpcfcxhbfg}; Alexandra Poulos {Alexandra Poulos Dblpcdcxbbbf}
+When to Checkpoint at the End of a Fixed-Length Reservation? | Quentin Barbut {Quentin Barbut Dblpdgaxdfjg}; Anne Benoit {Anne Benoit Dblpdixeefc}; Thomas Herault {Thomas Herault Dblphixdfdc}; Yves Robert {Yves Robert Dblprxyvesrobert}; Frédéric Vivien {Frédéric Vivien Dblpbexdihc}

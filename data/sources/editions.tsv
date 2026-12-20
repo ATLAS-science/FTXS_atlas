@@ -1,0 +1,16 @@
+# One row per edition of FTXS. Read by tools/import_items.py.
+n	year	own_number	host	dates	place	web
+1	2010	1	dsn	June 28, 2010	Chicago, Illinois, USA	
+2	2012	2	dsn	June 25, 2012	Boston, Massachusetts, USA	
+3	2013	3	hpdc	June 2013	New York, New York, USA	https://dl.acm.org/citation.cfm?id=2465813
+4	2014	4	dsn	June 23, 2014	Atlanta, Georgia, USA	
+5	2015	5	hpdc	June 15, 2015	Portland, Oregon, USA	https://doi.org/10.1145/2751504
+6	2016	6	hpdc	May 31, 2016	Kyoto, Japan	https://doi.org/10.1145/2909428
+7	2017	7	hpdc	June 2017	Washington, DC, USA	https://doi.org/10.1145/3086157
+8	2018	8	sc	November 16, 2018	Dallas, Texas, USA	https://ieeexplore.ieee.org/xpl/conhome/8563018/proceeding
+9	2019	9	sc	November 22, 2019	Denver, Colorado, USA	https://ieeexplore.ieee.org/xpl/conhome/8943072/proceeding
+10	2020	10	sc	November 11, 2020	online (SC20, planned for Atlanta, Georgia, USA)	https://doi.org/10.1109/FTXS51974.2020
+11	2021	11	sc	November 14, 2021	St. Louis, Missouri, USA	https://doi.org/10.1109/FTXS54580.2021
+12	2022	12	sc	November 2022	Dallas, Texas, USA	https://doi.org/10.1109/FTXS56515.2022
+13	2023	13	sc	November 2023	Denver, Colorado, USA	https://sc23.supercomputing.org/proceedings/workshops/workshop_sessions.html
+14	2024	14	sc	November 2024	Atlanta, Georgia, USA	https://sc24.supercomputing.org/proceedings/workshops/workshop_sessions.html

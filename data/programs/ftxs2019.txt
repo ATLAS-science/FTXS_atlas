@@ -1,0 +1,10 @@
+# FTXS 2019 (9th FTXS), held with SC 2019
+# source: dblp (conf/sc) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+Evaluating Compiler IR-Level Selective Instruction Duplication with Realistic Hardware Errors | Chun-Kai Chang {Chun-Kai Chang Dblpbixggdc}; Guanpeng Li {Guanpeng Li Dblpbfbxebai}; Mattan Erez {Mattan Erez Dblpjfxcaei}
+Enforcing Crash Consistency of Scientific Applications in Non-Volatile Main Memory Systems | Tyler Coy {Tyler Coy Dblpcfgxgige}; Xuechen Zhang {Xuechen Zhang Dblpfbxhedfyb}
+FaultSight: A Fault Analysis Tool for HPC Researchers | Einar Horn {Einar Horn Dblpcadxicaj}; Dakota Fulp {Dakota Fulp Dblpcdaxcdgf}; Jon Calhoun {Jon Calhoun Dblpcfcxhbfg}; Luke N. Olson {Luke N. Olson Dblpagxifgb}
+Asynchronous Receiver-Driven Replay for Local Rollback of MPI Applications | Nuria Losada {Nuria Losada Dblpbfdxhjid}; Aurélien Bouteiller {Aurelien Bouteiller Dblpjgxffej}; George Bosilca {George Bosilca Dblpddxfgcd}
+Node-Failure-Resistant Preconditioned Conjugate Gradient Method without Replacement Nodes | Carlos Pachajoa {Carlos Pachajoa Dblpbcfxccfh}; Christina Pacher {Christina Pacher Dblpcffxgaeb}; Wilfried N. Gansterer {Wilfried N. Gansterer Dblphdxdadh}
+Self-stabilizing Connected Components | Piyush Sao {Piyush Sao Dblpbecxijhj}; Christian Engelmann {Christian Engelmann Dblphbxefbe}; Srinivas Eswar {Srinivas Eswar Dblpccexbfgf}; Oded Green {Oded Green Dblpbbgxaiac}; Richard W. Vuduc {Richard W. Vuduc Dblpvxrvuduc}

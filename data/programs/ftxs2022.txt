@@ -1,0 +1,12 @@
+# FTXS 2022 (12th FTXS), held with SC 2022
+# source: https://sc22.supercomputing.org (programme pages); dblp (conf/ftxs) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+@keynote Featured talk | Harish Dixit {Harish Dixit Dblpdffxhfgh}
+Implicit Actions and Non-blocking Failure Recovery with MPI | Aurelien Bouteiller {Aurelien Bouteiller Dblpjgxffej}; George Bosilca {George Bosilca Dblpddxfgcd}
+ClusterLog: Clustering Logs for Effeftxsctive Log-based Anomaly Detection | Chris Egersdoerfer {Chris Egersdoerfer Dblpddixgffb}; Di Zhang {Di Zhang Dblpiaxdeicybf}; Dong Dai {Dong Dai Dblpffxgcgayb}
+Towards Precision-Aware Fault Tolerance Approaches for Mixed-Precision Applications | Bo Fang {Bo Fang Dblpigxdiiyc}; Siva Kumar Sastry Hari {Siva Hari Dblpifxfcf}; Timothy Tsai {Timothy Tsai Dblpahxfgifyc}; Xinyi Li {Xinyi Li Dblpbdjxecfh}; Ganesh Gopalakrishnan {Ganesh Gopalakrishnan Dblpgxggopalakrishnan}; Ignacio Laguna {Ignacio Laguna Dblphixfdac}; Kevin J. Barker {Kevin J. Barker Dblpcdxgfdd}; Ang Li {Ang Li Dblpddxciafyg}
+Recovery of Distributed Iterative Solvers for Linear Systems Using Non-Volatile RAM | Yehonatan Fridman {Yehonatan Fridman Dblpcgcxdjfi}; Yaniv Snir {Yaniv Snir Dblpdabxibge}; Harel Levin {Harel Levin Dblpcabxebeb}; Danny Hendler {Danny Hendler Dblphbxbeid}; Hagit Attiya {Hagit Attiya Dblpaxhagitattiya}; Gal Oren {Gal Oren Dblpbidxahdf}
+ReStore: In-Memory REplicated STORagE for Rapid Recovery in Fault-Tolerant Algorithms | Lukas Hübner {Lukas Hübner Dblpcegxafha}; Demian Hespe {Demian Hespe Dblpcafxcdeg}; Peter Sanders {Peter Sanders Dblpsxpetersanders}; Alexandros Stamatakis {Alexandros Stamatakis Dblpabxfab}
+ClusterLog: Clustering Logs for Effective Log-Based Anomaly Detection | Chris Egersdoerfer {Chris Egersdoerfer Dblpddixgffb}; Di Zhang {Di Zhang Dblpiaxdeicybf}; Dong Dai {Dong Dai Dblpffxgcgayb}
+Toward Precision-Aware Fault Tolerance Approaches for Mixed-Precision Applications | Bo Fang {Bo Fang Dblpigxdiiyc}; Siva Hari {Siva Hari Dblpifxfcf}; Timothy Tsai {Timothy Tsai Dblpahxfgifyc}; Xinyi Li {Xinyi Li Dblpbdjxecfh}; Ganesh Gopalakrishnan {Ganesh Gopalakrishnan Dblpgxggopalakrishnan}; Ignacio Laguna {Ignacio Laguna Dblphixfdac}; Kevin Barker {Kevin Barker Dblpbhexgfge}; Ang Li {Ang Li Dblpddxciafyg}

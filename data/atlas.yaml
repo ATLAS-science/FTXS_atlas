@@ -1,0 +1,21 @@
+# Settings of the FTXS atlas. Read by tools/build_atlas.py.
+id: ftxs
+short: "FTXS"
+name: "Workshop on Fault Tolerance for HPC at eXtreme Scale"
+edition_word: workshop
+repo: https://github.com/ZeboZebo702/FTXS_atlas
+site: https://zebozebo702.github.io/FTXS_atlas/
+intro: >-
+  Every circle is a person who gave a paper or a talk at FTXS, the Workshop on Fault Tolerance for HPC at eXtreme Scale:
+  a workshop on keeping very large supercomputers and their programs working when parts of them fail. It began in 2010 with DSN (also 2012 and 2014), met with HPDC in 2013 and 2015-2017, and with SC from 2018 to 2024.
+  It always met together with a bigger conference, but it has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers and their authors come from dblp, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the papers of 2010, 2012 and 2014 (held with DSN: the DSN workshop book does not say which papers were given at FTXS), the keynotes of 2017-2020, 2023, and the sessions and session chairs of most years.
+talks_note: >-
+  Keynotes, invited talks and panels are shown with a label and counted apart from the papers; turn them off
+  with the box “talks, panels and session chairs”.

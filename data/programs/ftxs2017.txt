@@ -1,0 +1,9 @@
+# FTXS 2017 (7th FTXS), held with HPDC 2017
+# source: dblp (conf/hpdc) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+Identifying the Right Replication Level to Detect and Correct Silent Errors at Scale | Anne Benoit {Anne Benoit Dblpdixeefc}; Aurélien Cavelan {Aurélien Cavelan Dblpbgbxefai}; Franck Cappello {Franck Cappello Dblpcxfranckcappello}; Padma Raghavan {Padma Raghavan Dblpjgxgbde}; Yves Robert {Yves Robert Dblprxyvesrobert}; Hongyang Sun {Hongyang Sun Dblpaaxcbbi}
+Optimal Checkpointing Period with Replicated Execution on Heterogeneous Platforms | Anne Benoit {Anne Benoit Dblpdixeefc}; Aurélien Cavelan {Aurélien Cavelan Dblpbgbxefai}; Valentin Le Fèvre {Valentin Le Fèvre Dblpbigxdajj}; Yves Robert {Yves Robert Dblprxyvesrobert}
+Towards New Metrics for High-Performance Computing Resilience | Saurabh Hukerikar {Saurabh Hukerikar Dblpbbhxiacb}; Rizwan A. Ashraf {Rizwan A. Ashraf Dblpcafxhbbg}; Christian Engelmann {Christian Engelmann Dblphbxefbe}
+A Non-Invasive Approach for Realizing Resilience in MPI | Umar Kalim {Umar Kalim Dblpbixfcjb}; Mark K. Gardner {Mark K. Gardner Dblpdbxecca}; Wu Feng {Wu Feng Dblpjixbahhe}
+Understanding the Spatial Characteristics of DRAM Errors in HPC Clusters | Ayush Patwari {Ayush Patwari Dblpcafxgjdd}; Ignacio Laguna {Ignacio Laguna Dblphixfdac}; Martin Schulz {Martin Schulz Dblpahxgffj}; Saurabh Bagchi {Saurabh Bagchi Dblpfhxjf}
