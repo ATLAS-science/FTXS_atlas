@@ -1,79 +1,79 @@
-edition,year,kind,title,people,session,programme
-3,2013,keynote,Toward resilient algorithms and applications,Michael A. Heroux,,ftxs2013.txt
-3,2013,invited,Circuits for resilient systems,Vivek De,,ftxs2013.txt
-3,2013,paper,Fault tolerance using lower fidelity data in adaptive mesh applications,Anshu Dubey; Prateeti Mohapatra; Klaus Weide,,ftxs2013.txt
-3,2013,paper,Replication for send-deterministic MPI HPC applications,Arnaud Lefray; Thomas Ropars; André Schiper,,ftxs2013.txt
-3,2013,paper,Using unreliable virtual hardware to inject errors in extreme-scale systems,Scott Levy; Matthew G. F. Dosanjh; Patrick G. Bridges; Kurt B. Ferreira,,ftxs2013.txt
-3,2013,paper,When is multi-version checkpointing needed?,Guoming Lu; Ziming Zheng; Andrew A. Chien,,ftxs2013.txt
-3,2013,paper,Fault detection in multi-core processors using chaotic maps,Nageswara S. V. Rao,,ftxs2013.txt
-3,2013,paper,Neutron sensitivity and software hardening strategies for matrix multiplication and FFT on graphics processing units,Paolo Rech; Laércio Lima Pilla; Francesco Silvestri; Philippe Olivier Alexandre Navaux; Luigi Carro,,ftxs2013.txt
-3,2013,paper,Energy-aware I/O optimization for checkpoint and restart on a NAND flash memory system,Takafumi Saito; Kento Sato; Hitoshi Sato; Satoshi Matsuoka,,ftxs2013.txt
-5,2015,keynote,Failures in Large-Scale Systems: Insights from the Field,Sudhanva Gurumurthi,,ftxs2015.txt
-5,2015,paper,Resilient Matrix Multiplication of Hierarchical Semi-Separable Matrices,Brian Austin; Eric Roman; Xiaoye Sherry Li,,ftxs2015.txt
-5,2015,paper,Voltage Overscaling Algorithms for Energy-Efficient Workflow Computations With Timing Errors,Aurélien Cavelan; Yves Robert; Hongyang Sun; Frédéric Vivien,,ftxs2015.txt
-5,2015,paper,How Much SSD Is Useful for Resilience in Supercomputers,Aiman Fang; Andrew A. Chien,,ftxs2015.txt
-5,2015,paper,A Principled Approach to HPC Event Monitoring,Alireza Goudarzi; Dorian C. Arnold; Darko Stefanovic; Kurt B. Ferreira; Guy Feldman,,ftxs2015.txt
-5,2015,paper,Empirical Studies of the Soft Error Susceptibility ofSorting Algorithms to Statistical Fault Injection,Qiang Guan; Nathan DeBardeleben; Sean Blanchard; Song Fu,,ftxs2015.txt
-5,2015,paper,Transient Fault Resilient QR Factorization on GPUs,Felix Loh; Parameswaran Ramanathan; Kewal K. Saluja,,ftxs2015.txt
-5,2015,paper,LogDiver: A Tool for Measuring Resilience of Extreme-Scale Systems and Applications,Catello Di Martino; Saurabh Jha; William Kramer; Zbigniew T. Kalbarczyk; Ravishankar K. Iyer,,ftxs2015.txt
-5,2015,paper,The Path to Exascale: Code Optimizations and Hardening Solutions Reliability,Daniel Alfonso Gonçalves de Oliveira; Laércio Lima Pilla; Caio B. Lunardi; Luigi Carro; Philippe Olivier Alexandre Navaux; Paolo Rech,,ftxs2015.txt
-5,2015,paper,"Evolving the Message Passing Programming Model via a Fault-Tolerant, Object-oriented Transport Layer",Jeremiah J. Wilke; Keita Teranishi; Janine C. Bennett; Hemanth Kolla; David S. Hollman; Nicole Slattengren,,ftxs2015.txt
-6,2016,invited,The K computer and its failures,Fumiyoshi Shoji,,ftxs2016.txt
-6,2016,paper,An Examination of the Impact of Failure Distribution on Coordinated Checkpoint/Restart,Scott Levy; Kurt B. Ferreira,,ftxs2016.txt
-6,2016,paper,Fault Tolerance in the Parareal Method,Allan S. Nielsen; Jan S. Hesthaven,,ftxs2016.txt
-6,2016,paper,Adding Fault Tolerance to NPB Benchmarks Using ULFM,Zachary W. Parchman; Geoffroy Vallée; Thomas J. Naughton; Christian Engelmann; David E. Bernholdt; Stephen L. Scott,,ftxs2016.txt
-6,2016,paper,ULFM-MPI Implementation of a Resilient Task-Based Partial Differential Equations Preconditioner,Francesco Rizzi; Karla Morris; Khachik Sargsyan; Paul Mycek; Cosmin Safta; Bert J. Debusschere; Olivier P. Le Maître; Omar M. Knio,,ftxs2016.txt
-6,2016,paper,In-Situ Mitigation of Silent Data Corruption in PDE Solvers,Maher Salloum; Jackson R. Mayo; Robert C. Armstrong,,ftxs2016.txt
-6,2016,paper,A Self-Correcting Connected Components Algorithm,Piyush Sao; Oded Green; Chirag Jain; Richard W. Vuduc,,ftxs2016.txt
-7,2017,paper,Identifying the Right Replication Level to Detect and Correct Silent Errors at Scale,Anne Benoit; Aurélien Cavelan; Franck Cappello; Padma Raghavan; Yves Robert; Hongyang Sun,,ftxs2017.txt
-7,2017,paper,Optimal Checkpointing Period with Replicated Execution on Heterogeneous Platforms,Anne Benoit; Aurélien Cavelan; Valentin Le Fèvre; Yves Robert,,ftxs2017.txt
-7,2017,paper,Towards New Metrics for High-Performance Computing Resilience,Saurabh Hukerikar; Rizwan A. Ashraf; Christian Engelmann,,ftxs2017.txt
-7,2017,paper,A Non-Invasive Approach for Realizing Resilience in MPI,Umar Kalim; Mark K. Gardner; Wu Feng,,ftxs2017.txt
-7,2017,paper,Understanding the Spatial Characteristics of DRAM Errors in HPC Clusters,Ayush Patwari; Ignacio Laguna; Martin Schulz; Saurabh Bagchi,,ftxs2017.txt
-8,2018,paper,SaNSA - The Supercomputer and Node State Architecture,Neil Agarwal; Hugh Greenberg; Sean Blanchard; Nathan DeBardeleben,,ftxs2018.txt
-8,2018,paper,Analyzing the Impact of System Reliability Events on Applications in the Titan Supercomputer,Rizwan A. Ashraf; Christian Engelmann,,ftxs2018.txt
-8,2018,paper,A Comprehensive Informative Metric for Analyzing HPC System Status Using the LogSCAN Platform,Yawei Hui; Byung-Hoon Park; Christian Engelmann,,ftxs2018.txt
-8,2018,paper,Fault Tolerant Cholesky Factorization on GPUs,Felix Loh; Kewal K. Saluja; Parameswaran Ramanathan,,ftxs2018.txt
-8,2018,paper,Towards Ad Hoc Recovery for Soft Errors,Nuria Losada; Leonardo Bautista-Gomez; Kai Keller; Osman S. Unsal,,ftxs2018.txt
-8,2018,paper,Extending and Evaluating Fault-Tolerant Preconditioned Conjugate Gradient Methods,Carlos Pachajoa; Markus Levonyak; Wilfried N. Gansterer,,ftxs2018.txt
-8,2018,paper,CPU Overheating Characterization in HPC Systems: A Case Study,Marc Platini; Thomas Ropars; Benoit Pelletier; Noel De Palma,,ftxs2018.txt
-8,2018,paper,Improving Application Resilience by Extending Error Correction with Contextual Information,Alexandra Poulos; Dylan Wallace; Robert Robey; Laura Monroe; Vanessa Job; Sean Blanchard; William M. Jones; Nathan DeBardeleben,,ftxs2018.txt
-8,2018,paper,Influence of A-Posteriori Subcell Limiting on Fault Frequency in Higher-Order DG Schemes,Anne Reinarz; Jean-Mathieu Gallard; Michael Bader,,ftxs2018.txt
-9,2019,paper,Evaluating Compiler IR-Level Selective Instruction Duplication with Realistic Hardware Errors,Chun-Kai Chang; Guanpeng Li; Mattan Erez,,ftxs2019.txt
-9,2019,paper,Enforcing Crash Consistency of Scientific Applications in Non-Volatile Main Memory Systems,Tyler Coy; Xuechen Zhang,,ftxs2019.txt
-9,2019,paper,FaultSight: A Fault Analysis Tool for HPC Researchers,Einar Horn; Dakota Fulp; Jon Calhoun; Luke N. Olson,,ftxs2019.txt
-9,2019,paper,Asynchronous Receiver-Driven Replay for Local Rollback of MPI Applications,Nuria Losada; Aurelien Bouteiller; George Bosilca,,ftxs2019.txt
-9,2019,paper,Node-Failure-Resistant Preconditioned Conjugate Gradient Method without Replacement Nodes,Carlos Pachajoa; Christina Pacher; Wilfried N. Gansterer,,ftxs2019.txt
-9,2019,paper,Self-stabilizing Connected Components,Piyush Sao; Christian Engelmann; Srinivas Eswar; Oded Green; Richard W. Vuduc,,ftxs2019.txt
-10,2020,paper,Checkpointing OpenSHMEM Programs Using Compiler Analysis,Md Abdullah Shahneous Bari; Debasmita Basu; Wenbin Lu; Tony Curtis; Barbara M. Chapman,,ftxs2020.txt
-10,2020,paper,Towards Distributed Software Resilience in Asynchronous Many- Task Programming Models,Nikunj Gupta; Jackson R. Mayo; Adrian S. Lemoine; Hartmut Kaiser,,ftxs2020.txt
-10,2020,paper,Improving Scalability of Silent-Error Resilience for Message-Passing Solvers via Local Recovery and Asynchrony,Hemanth Kolla; Jackson R. Mayo; Keita Teranishi; Robert C. Armstrong,,ftxs2020.txt
-10,2020,paper,Models for Resilience Design Patterns,Mohit Kumar; Christian Engelmann,,ftxs2020.txt
-10,2020,paper,From tasks graphs to asynchronous distributed checkpointing with local restart,Romain Lion; Samuel Thibault,,ftxs2020.txt
-10,2020,paper,A Generic Strategy for Node-Failure Resilience for Certain Iterative Linear Algebra Methods,Carlos Pachajoa; Robert Ernstbrunner; Wilfried N. Gansterer,,ftxs2020.txt
-11,2021,keynote,Fault Tolerance and Resilience in Neuromorphic Systems,Catherine Schuman,,ftxs2021.txt
-11,2021,paper,Statistical Framework for Two-Party Acceptance Testing of HPC Systems for Reliability,Nathan DeBardeleben; Tom Burr; Stephen Penton; Craig S. Walker; Josip Loncaric; William M. Jones,,ftxs2021.txt
-11,2021,paper,Assessing the Use Cases of Persistent Memory in High-Performance Scientific Computing,Yehonatan Fridman; Yaniv Snir; Matan Rusanovsky; Kfir Zvi; Harel Levin; Danny Hendler; Hagit Attiya; Gal Oren,,ftxs2021.txt
-11,2021,paper,Incorporating Fault-Tolerance Awareness into System-Level Modeling and Simulation,Trokon Johnson; Herman Lam,,ftxs2021.txt
-11,2021,paper,Relaxed Replication for Energy Efficient and Resilient GPU Computing,Zheng Miao; Jon Calhoun; Rong Ge,,ftxs2021.txt
-11,2021,paper,Doubt and Redundancy Kill Soft Errors - Towards Detection and Correction of Silent Data Corruption in Task-based Numerical Software,Philipp Samfass; Tobias Weinzierl; Anne Reinarz; Michael Bader,,ftxs2021.txt
-12,2022,keynote,Featured talk,Harish Dixit,,ftxs2022.txt
-12,2022,paper,Implicit Actions and Non-blocking Failure Recovery with MPI,Aurelien Bouteiller; George Bosilca,,ftxs2022.txt
-12,2022,paper,ClusterLog: Clustering Logs for Effeftxsctive Log-based Anomaly Detection,Chris Egersdoerfer; Di Zhang; Dong Dai,,ftxs2022.txt
-12,2022,paper,Towards Precision-Aware Fault Tolerance Approaches for Mixed-Precision Applications,Bo Fang; Siva Kumar Sastry Hari; Timothy Tsai; Xinyi Li; Ganesh Gopalakrishnan; Ignacio Laguna; Kevin J. Barker; Ang Li,,ftxs2022.txt
-12,2022,paper,Recovery of Distributed Iterative Solvers for Linear Systems Using Non-Volatile RAM,Yehonatan Fridman; Yaniv Snir; Harel Levin; Danny Hendler; Hagit Attiya; Gal Oren,,ftxs2022.txt
-12,2022,paper,ReStore: In-Memory REplicated STORagE for Rapid Recovery in Fault-Tolerant Algorithms,Lukas Hübner; Demian Hespe; Peter Sanders; Alexandros Stamatakis,,ftxs2022.txt
-12,2022,paper,ClusterLog: Clustering Logs for Effective Log-Based Anomaly Detection,Chris Egersdoerfer; Di Zhang; Dong Dai,,ftxs2022.txt
-12,2022,paper,Toward Precision-Aware Fault Tolerance Approaches for Mixed-Precision Applications,Bo Fang; Siva Kumar Sastry Hari; Timothy Tsai; Xinyi Li; Ganesh Gopalakrishnan; Ignacio Laguna; Kevin Barker; Ang Li,,ftxs2022.txt
-13,2023,paper,Optimizing Write Performance for Checkpointing to Parallel File Systems Using LSM-Trees,Serdar Bulut; Steven A. Wright,,ftxs2023.txt
-13,2023,paper,Recovery from Silent Data Corruption via Spatial Data Prediction,Kristen Guernsey; Sarah Placke; Alexandra Poulos; Jon Calhoun,,ftxs2023.txt
-13,2023,paper,Disk Failure Trends in Alpine Storage System,Anjus George; Jesse Hanley; Sarp Oral,,ftxs2023.txt
-13,2023,paper,Using Benford's Law to Identify Unusual Failure Regions,Kurt B. Ferreira; Scott Levy,,ftxs2023.txt
-13,2023,paper,Dynamic Selective Protection of Sparse Iterative Solvers via ML Prediction of Soft Error Impacts,Zizhao Chen; Thomas Verrecchia; Hongyang Sun; Joshua Booth; Padma Raghavan,,ftxs2023.txt
-13,2023,paper,Evaluating the Resiliency of Posits for Scientific Computing,Benjamin Schlueter; Jon Calhoun; Alexandra Poulos,,ftxs2023.txt
-13,2023,paper,When to Checkpoint at the End of a Fixed-Length Reservation?,Quentin Barbut; Anne Benoit; Thomas Herault; Yves Robert; Frédéric Vivien,,ftxs2023.txt
-14,2024,invited,Error-Resilient Machine Learning for HPC: Challenges and Opportunities,Karthik Pattabiraman,,ftxs2024.txt
-14,2024,paper,Achieving High-Performance Fault-Tolerant Routing in HyperX Interconnection Networks,Cristóbal Camarero; Alejandro Cano; Carmen Martínez; Ramón Beivide,,ftxs2024.txt
-14,2024,paper,From Failure to Insight: Analyzing Disk Breakdowns in Large-Scale HPC Environments,Anjus George; Meng Wang; Jesse Hanley; Garrett Wilson Ransom; John Bent; Christopher Zimmer,,ftxs2024.txt
-14,2024,paper,Octopus: Experiences with a Hybrid Event-Driven Architecture for Distributed Scientific Computing,Haochen Pan; Ryan Chard; Sicheng Zhou; Alok Kamatar; Rafael Vescovi; Valerie Hayot-Sasson; André Bauer; Maxime Gonthier; Kyle Chard; Ian Foster,,ftxs2024.txt
-14,2024,paper,Checkpointing Strategies for a Fixed-Length Execution,Anne Benoit; Lucas Perotin; Yves Robert; Frédéric Vivien,,ftxs2024.txt
+edition,year,kind,title,people,session,track,programme
+3,2013,keynote,Toward resilient algorithms and applications,Michael A. Heroux,,,ftxs2013.txt
+3,2013,invited,Circuits for resilient systems,Vivek De,,,ftxs2013.txt
+3,2013,paper,Fault tolerance using lower fidelity data in adaptive mesh applications,Anshu Dubey; Prateeti Mohapatra; Klaus Weide,,,ftxs2013.txt
+3,2013,paper,Replication for send-deterministic MPI HPC applications,Arnaud Lefray; Thomas Ropars; André Schiper,,,ftxs2013.txt
+3,2013,paper,Using unreliable virtual hardware to inject errors in extreme-scale systems,Scott Levy; Matthew G. F. Dosanjh; Patrick G. Bridges; Kurt B. Ferreira,,,ftxs2013.txt
+3,2013,paper,When is multi-version checkpointing needed?,Guoming Lu; Ziming Zheng; Andrew A. Chien,,,ftxs2013.txt
+3,2013,paper,Fault detection in multi-core processors using chaotic maps,Nageswara S. V. Rao,,,ftxs2013.txt
+3,2013,paper,Neutron sensitivity and software hardening strategies for matrix multiplication and FFT on graphics processing units,Paolo Rech; Laércio Lima Pilla; Francesco Silvestri; Philippe Olivier Alexandre Navaux; Luigi Carro,,,ftxs2013.txt
+3,2013,paper,Energy-aware I/O optimization for checkpoint and restart on a NAND flash memory system,Takafumi Saito; Kento Sato; Hitoshi Sato; Satoshi Matsuoka,,,ftxs2013.txt
+5,2015,keynote,Failures in Large-Scale Systems: Insights from the Field,Sudhanva Gurumurthi,,,ftxs2015.txt
+5,2015,paper,Resilient Matrix Multiplication of Hierarchical Semi-Separable Matrices,Brian Austin; Eric Roman; Xiaoye Sherry Li,,,ftxs2015.txt
+5,2015,paper,Voltage Overscaling Algorithms for Energy-Efficient Workflow Computations With Timing Errors,Aurélien Cavelan; Yves Robert; Hongyang Sun; Frédéric Vivien,,,ftxs2015.txt
+5,2015,paper,How Much SSD Is Useful for Resilience in Supercomputers,Aiman Fang; Andrew A. Chien,,,ftxs2015.txt
+5,2015,paper,A Principled Approach to HPC Event Monitoring,Alireza Goudarzi; Dorian C. Arnold; Darko Stefanovic; Kurt B. Ferreira; Guy Feldman,,,ftxs2015.txt
+5,2015,paper,Empirical Studies of the Soft Error Susceptibility ofSorting Algorithms to Statistical Fault Injection,Qiang Guan; Nathan DeBardeleben; Sean Blanchard; Song Fu,,,ftxs2015.txt
+5,2015,paper,Transient Fault Resilient QR Factorization on GPUs,Felix Loh; Parameswaran Ramanathan; Kewal K. Saluja,,,ftxs2015.txt
+5,2015,paper,LogDiver: A Tool for Measuring Resilience of Extreme-Scale Systems and Applications,Catello Di Martino; Saurabh Jha; William Kramer; Zbigniew T. Kalbarczyk; Ravishankar K. Iyer,,,ftxs2015.txt
+5,2015,paper,The Path to Exascale: Code Optimizations and Hardening Solutions Reliability,Daniel Alfonso Gonçalves de Oliveira; Laércio Lima Pilla; Caio B. Lunardi; Luigi Carro; Philippe Olivier Alexandre Navaux; Paolo Rech,,,ftxs2015.txt
+5,2015,paper,"Evolving the Message Passing Programming Model via a Fault-Tolerant, Object-oriented Transport Layer",Jeremiah J. Wilke; Keita Teranishi; Janine C. Bennett; Hemanth Kolla; David S. Hollman; Nicole Slattengren,,,ftxs2015.txt
+6,2016,invited,The K computer and its failures,Fumiyoshi Shoji,,,ftxs2016.txt
+6,2016,paper,An Examination of the Impact of Failure Distribution on Coordinated Checkpoint/Restart,Scott Levy; Kurt B. Ferreira,,,ftxs2016.txt
+6,2016,paper,Fault Tolerance in the Parareal Method,Allan S. Nielsen; Jan S. Hesthaven,,,ftxs2016.txt
+6,2016,paper,Adding Fault Tolerance to NPB Benchmarks Using ULFM,Zachary W. Parchman; Geoffroy Vallée; Thomas J. Naughton; Christian Engelmann; David E. Bernholdt; Stephen L. Scott,,,ftxs2016.txt
+6,2016,paper,ULFM-MPI Implementation of a Resilient Task-Based Partial Differential Equations Preconditioner,Francesco Rizzi; Karla Morris; Khachik Sargsyan; Paul Mycek; Cosmin Safta; Bert J. Debusschere; Olivier P. Le Maître; Omar M. Knio,,,ftxs2016.txt
+6,2016,paper,In-Situ Mitigation of Silent Data Corruption in PDE Solvers,Maher Salloum; Jackson R. Mayo; Robert C. Armstrong,,,ftxs2016.txt
+6,2016,paper,A Self-Correcting Connected Components Algorithm,Piyush Sao; Oded Green; Chirag Jain; Richard W. Vuduc,,,ftxs2016.txt
+7,2017,paper,Identifying the Right Replication Level to Detect and Correct Silent Errors at Scale,Anne Benoit; Aurélien Cavelan; Franck Cappello; Padma Raghavan; Yves Robert; Hongyang Sun,,,ftxs2017.txt
+7,2017,paper,Optimal Checkpointing Period with Replicated Execution on Heterogeneous Platforms,Anne Benoit; Aurélien Cavelan; Valentin Le Fèvre; Yves Robert,,,ftxs2017.txt
+7,2017,paper,Towards New Metrics for High-Performance Computing Resilience,Saurabh Hukerikar; Rizwan A. Ashraf; Christian Engelmann,,,ftxs2017.txt
+7,2017,paper,A Non-Invasive Approach for Realizing Resilience in MPI,Umar Kalim; Mark K. Gardner; Wu Feng,,,ftxs2017.txt
+7,2017,paper,Understanding the Spatial Characteristics of DRAM Errors in HPC Clusters,Ayush Patwari; Ignacio Laguna; Martin Schulz; Saurabh Bagchi,,,ftxs2017.txt
+8,2018,paper,SaNSA - The Supercomputer and Node State Architecture,Neil Agarwal; Hugh Greenberg; Sean Blanchard; Nathan DeBardeleben,,,ftxs2018.txt
+8,2018,paper,Analyzing the Impact of System Reliability Events on Applications in the Titan Supercomputer,Rizwan A. Ashraf; Christian Engelmann,,,ftxs2018.txt
+8,2018,paper,A Comprehensive Informative Metric for Analyzing HPC System Status Using the LogSCAN Platform,Yawei Hui; Byung-Hoon Park; Christian Engelmann,,,ftxs2018.txt
+8,2018,paper,Fault Tolerant Cholesky Factorization on GPUs,Felix Loh; Kewal K. Saluja; Parameswaran Ramanathan,,,ftxs2018.txt
+8,2018,paper,Towards Ad Hoc Recovery for Soft Errors,Nuria Losada; Leonardo Bautista-Gomez; Kai Keller; Osman S. Unsal,,,ftxs2018.txt
+8,2018,paper,Extending and Evaluating Fault-Tolerant Preconditioned Conjugate Gradient Methods,Carlos Pachajoa; Markus Levonyak; Wilfried N. Gansterer,,,ftxs2018.txt
+8,2018,paper,CPU Overheating Characterization in HPC Systems: A Case Study,Marc Platini; Thomas Ropars; Benoit Pelletier; Noel De Palma,,,ftxs2018.txt
+8,2018,paper,Improving Application Resilience by Extending Error Correction with Contextual Information,Alexandra Poulos; Dylan Wallace; Robert Robey; Laura Monroe; Vanessa Job; Sean Blanchard; William M. Jones; Nathan DeBardeleben,,,ftxs2018.txt
+8,2018,paper,Influence of A-Posteriori Subcell Limiting on Fault Frequency in Higher-Order DG Schemes,Anne Reinarz; Jean-Mathieu Gallard; Michael Bader,,,ftxs2018.txt
+9,2019,paper,Evaluating Compiler IR-Level Selective Instruction Duplication with Realistic Hardware Errors,Chun-Kai Chang; Guanpeng Li; Mattan Erez,,,ftxs2019.txt
+9,2019,paper,Enforcing Crash Consistency of Scientific Applications in Non-Volatile Main Memory Systems,Tyler Coy; Xuechen Zhang,,,ftxs2019.txt
+9,2019,paper,FaultSight: A Fault Analysis Tool for HPC Researchers,Einar Horn; Dakota Fulp; Jon Calhoun; Luke N. Olson,,,ftxs2019.txt
+9,2019,paper,Asynchronous Receiver-Driven Replay for Local Rollback of MPI Applications,Nuria Losada; Aurelien Bouteiller; George Bosilca,,,ftxs2019.txt
+9,2019,paper,Node-Failure-Resistant Preconditioned Conjugate Gradient Method without Replacement Nodes,Carlos Pachajoa; Christina Pacher; Wilfried N. Gansterer,,,ftxs2019.txt
+9,2019,paper,Self-stabilizing Connected Components,Piyush Sao; Christian Engelmann; Srinivas Eswar; Oded Green; Richard W. Vuduc,,,ftxs2019.txt
+10,2020,paper,Checkpointing OpenSHMEM Programs Using Compiler Analysis,Md Abdullah Shahneous Bari; Debasmita Basu; Wenbin Lu; Tony Curtis; Barbara M. Chapman,,,ftxs2020.txt
+10,2020,paper,Towards Distributed Software Resilience in Asynchronous Many- Task Programming Models,Nikunj Gupta; Jackson R. Mayo; Adrian S. Lemoine; Hartmut Kaiser,,,ftxs2020.txt
+10,2020,paper,Improving Scalability of Silent-Error Resilience for Message-Passing Solvers via Local Recovery and Asynchrony,Hemanth Kolla; Jackson R. Mayo; Keita Teranishi; Robert C. Armstrong,,,ftxs2020.txt
+10,2020,paper,Models for Resilience Design Patterns,Mohit Kumar; Christian Engelmann,,,ftxs2020.txt
+10,2020,paper,From tasks graphs to asynchronous distributed checkpointing with local restart,Romain Lion; Samuel Thibault,,,ftxs2020.txt
+10,2020,paper,A Generic Strategy for Node-Failure Resilience for Certain Iterative Linear Algebra Methods,Carlos Pachajoa; Robert Ernstbrunner; Wilfried N. Gansterer,,,ftxs2020.txt
+11,2021,keynote,Fault Tolerance and Resilience in Neuromorphic Systems,Catherine Schuman,,,ftxs2021.txt
+11,2021,paper,Statistical Framework for Two-Party Acceptance Testing of HPC Systems for Reliability,Nathan DeBardeleben; Tom Burr; Stephen Penton; Craig S. Walker; Josip Loncaric; William M. Jones,,,ftxs2021.txt
+11,2021,paper,Assessing the Use Cases of Persistent Memory in High-Performance Scientific Computing,Yehonatan Fridman; Yaniv Snir; Matan Rusanovsky; Kfir Zvi; Harel Levin; Danny Hendler; Hagit Attiya; Gal Oren,,,ftxs2021.txt
+11,2021,paper,Incorporating Fault-Tolerance Awareness into System-Level Modeling and Simulation,Trokon Johnson; Herman Lam,,,ftxs2021.txt
+11,2021,paper,Relaxed Replication for Energy Efficient and Resilient GPU Computing,Zheng Miao; Jon Calhoun; Rong Ge,,,ftxs2021.txt
+11,2021,paper,Doubt and Redundancy Kill Soft Errors - Towards Detection and Correction of Silent Data Corruption in Task-based Numerical Software,Philipp Samfass; Tobias Weinzierl; Anne Reinarz; Michael Bader,,,ftxs2021.txt
+12,2022,keynote,Featured talk,Harish Dixit,,,ftxs2022.txt
+12,2022,paper,Implicit Actions and Non-blocking Failure Recovery with MPI,Aurelien Bouteiller; George Bosilca,,,ftxs2022.txt
+12,2022,paper,ClusterLog: Clustering Logs for Effeftxsctive Log-based Anomaly Detection,Chris Egersdoerfer; Di Zhang; Dong Dai,,,ftxs2022.txt
+12,2022,paper,Towards Precision-Aware Fault Tolerance Approaches for Mixed-Precision Applications,Bo Fang; Siva Kumar Sastry Hari; Timothy Tsai; Xinyi Li; Ganesh Gopalakrishnan; Ignacio Laguna; Kevin J. Barker; Ang Li,,,ftxs2022.txt
+12,2022,paper,Recovery of Distributed Iterative Solvers for Linear Systems Using Non-Volatile RAM,Yehonatan Fridman; Yaniv Snir; Harel Levin; Danny Hendler; Hagit Attiya; Gal Oren,,,ftxs2022.txt
+12,2022,paper,ReStore: In-Memory REplicated STORagE for Rapid Recovery in Fault-Tolerant Algorithms,Lukas Hübner; Demian Hespe; Peter Sanders; Alexandros Stamatakis,,,ftxs2022.txt
+12,2022,paper,ClusterLog: Clustering Logs for Effective Log-Based Anomaly Detection,Chris Egersdoerfer; Di Zhang; Dong Dai,,,ftxs2022.txt
+12,2022,paper,Toward Precision-Aware Fault Tolerance Approaches for Mixed-Precision Applications,Bo Fang; Siva Kumar Sastry Hari; Timothy Tsai; Xinyi Li; Ganesh Gopalakrishnan; Ignacio Laguna; Kevin Barker; Ang Li,,,ftxs2022.txt
+13,2023,paper,Optimizing Write Performance for Checkpointing to Parallel File Systems Using LSM-Trees,Serdar Bulut; Steven A. Wright,,,ftxs2023.txt
+13,2023,paper,Recovery from Silent Data Corruption via Spatial Data Prediction,Kristen Guernsey; Sarah Placke; Alexandra Poulos; Jon Calhoun,,,ftxs2023.txt
+13,2023,paper,Disk Failure Trends in Alpine Storage System,Anjus George; Jesse Hanley; Sarp Oral,,,ftxs2023.txt
+13,2023,paper,Using Benford's Law to Identify Unusual Failure Regions,Kurt B. Ferreira; Scott Levy,,,ftxs2023.txt
+13,2023,paper,Dynamic Selective Protection of Sparse Iterative Solvers via ML Prediction of Soft Error Impacts,Zizhao Chen; Thomas Verrecchia; Hongyang Sun; Joshua Booth; Padma Raghavan,,,ftxs2023.txt
+13,2023,paper,Evaluating the Resiliency of Posits for Scientific Computing,Benjamin Schlueter; Jon Calhoun; Alexandra Poulos,,,ftxs2023.txt
+13,2023,paper,When to Checkpoint at the End of a Fixed-Length Reservation?,Quentin Barbut; Anne Benoit; Thomas Herault; Yves Robert; Frédéric Vivien,,,ftxs2023.txt
+14,2024,invited,Error-Resilient Machine Learning for HPC: Challenges and Opportunities,Karthik Pattabiraman,,,ftxs2024.txt
+14,2024,paper,Achieving High-Performance Fault-Tolerant Routing in HyperX Interconnection Networks,Cristóbal Camarero; Alejandro Cano; Carmen Martínez; Ramón Beivide,,,ftxs2024.txt
+14,2024,paper,From Failure to Insight: Analyzing Disk Breakdowns in Large-Scale HPC Environments,Anjus George; Meng Wang; Jesse Hanley; Garrett Wilson Ransom; John Bent; Christopher Zimmer,,,ftxs2024.txt
+14,2024,paper,Octopus: Experiences with a Hybrid Event-Driven Architecture for Distributed Scientific Computing,Haochen Pan; Ryan Chard; Sicheng Zhou; Alok Kamatar; Rafael Vescovi; Valerie Hayot-Sasson; André Bauer; Maxime Gonthier; Kyle Chard; Ian Foster,,,ftxs2024.txt
+14,2024,paper,Checkpointing Strategies for a Fixed-Length Execution,Anne Benoit; Lucas Perotin; Yves Robert; Frédéric Vivien,,,ftxs2024.txt
