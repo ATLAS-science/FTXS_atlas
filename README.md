@@ -1,6 +1,6 @@
 # FTXS Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/FTXS_atlas/**
+**Open the atlas: https://atlas-science.github.io/FTXS_atlas/**
 
 A map of the people of **FTXS, the Workshop on Fault Tolerance for HPC at eXtreme Scale**: a workshop on keeping very large supercomputers and their programs working when parts of them fail.
 

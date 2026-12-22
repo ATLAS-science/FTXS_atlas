@@ -3,8 +3,8 @@ id: ftxs
 short: "FTXS"
 name: "Workshop on Fault Tolerance for HPC at eXtreme Scale"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/FTXS_atlas
-site: https://zebozebo702.github.io/FTXS_atlas/
+repo: https://github.com/ATLAS-science/FTXS_atlas
+site: https://atlas-science.github.io/FTXS_atlas/
 intro: >-
   Every circle is a person who gave a paper or a talk at FTXS, the Workshop on Fault Tolerance for HPC at eXtreme Scale:
   a workshop on keeping very large supercomputers and their programs working when parts of them fail. It began in 2010 with DSN (also 2012 and 2014), met with HPDC in 2013 and 2015-2017, and with SC from 2018 to 2024.
